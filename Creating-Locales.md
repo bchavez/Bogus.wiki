@@ -66,4 +66,4 @@ for (var i = 0; i < avatarUri.length; i++) {
 ```
 
 #### Also one last important reminder ...
-If you're updating a locale be sure to add items at the ***end*** of an array not the top since it might break some unit tests. Ideally, please run all unit tests before submitting a pull request for maximum acceptance awesomeness.
+If you're updating a locale be sure to add items at the ***end*** of an array not the beginning of an array. Adding items at the beginning of an array might break some unit tests based on our seeded test value. Ideally, please run all unit tests before submitting a pull request for maximum acceptance awesomeness.
