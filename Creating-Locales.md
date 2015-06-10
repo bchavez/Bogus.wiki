@@ -53,9 +53,11 @@ en.internet = {
 //For more information, please visit: http://uifaces.com/authorized
 var avatarUri = ["jarjan/128.jpg",
     "mahdif/128.jpg",
-    "sprayaga/128.jpg",
-    "ruzinav/128.jpg",
-...
+    "akashsharma39/128.jpg",
+    "falling_soul/128.jpg",
+    "sainraja/128.jpg",
+    ... ]
+
 en.internet.avatar_uri = [];
 
 for (var i = 0; i < avatarUri.length; i++) {
