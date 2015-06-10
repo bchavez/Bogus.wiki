@@ -2,4 +2,4 @@ Bogus for .NET/C#
 =======
 
 * Examples
-* Creating Locales
+* [Creating Locales](https://github.com/bchavez/Bogus/wiki/Creating-Locales)
