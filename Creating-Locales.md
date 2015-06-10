@@ -4,7 +4,7 @@ You can edit or add locales in:
 ```
 Source\Bogus\locales
 ```
-When **Bogus** is compiled, locale `.js` files are executed in a JavaScript VM and the result locale is converted to Json saved in `Source\Bogus\data` which is the basis for the `Bogus` dataset database.  So when updating or creating new locales, ***do not edit any `*.locale.json` files only `*.js` locale files***.
+When **Bogus** is compiled, locale `.js` files are executed in a JavaScript VM and the result locale is converted to Json saved in `Source\Bogus\data` which is the basis for the `Bogus` dataset database.  So when updating or creating new locales, ***do not edit any `.locale.json` files only `.js` locale files***.
 
 The format of a locale should look like:
 
