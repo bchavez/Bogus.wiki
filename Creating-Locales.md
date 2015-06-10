@@ -30,3 +30,35 @@ en.name = {
          ]
     }
 ```
+Again, these are not *json* files, these are *really* **JavaScript** files. So, in theory, you could execute any valid JavaScript code inside these files if you really wanted to. For example, checkout how we populate the avatars for the internet category:
+
+```
+en.internet = {
+  "free_email": [
+    "gmail.com",
+    "yahoo.com",
+    "hotmail.com"
+  ],
+  "domain_suffix": [
+    "com",
+    "biz",
+    "info",
+    "name",
+    "net",
+    "org"
+  ]
+};
+
+//All this avatar have been authorized by its awesome users to be use on live websites (not just mockups)
+//For more information, please visit: http://uifaces.com/authorized
+var avatarUri = ["jarjan/128.jpg",
+    "mahdif/128.jpg",
+    "sprayaga/128.jpg",
+    "ruzinav/128.jpg",
+...
+en.internet.avatar_uri = [];
+
+for (var i = 0; i < avatarUri.length; i++) {
+  en.internet.avatar_uri.push("https://s3.amazonaws.com/uifaces/faces/twitter/" + avatarUri[i]);
+};
+```
