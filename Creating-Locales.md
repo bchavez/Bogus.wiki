@@ -64,3 +64,6 @@ for (var i = 0; i < avatarUri.length; i++) {
   en.internet.avatar_uri.push("https://s3.amazonaws.com/uifaces/faces/twitter/" + avatarUri[i]);
 };
 ```
+
+#### Also one last important reminder ...
+If you're updating a locale be sure to add items at the ***end*** of an array not the top since it might break some unit tests. Ideally, please run all unit tests before submitting a pull request for maximum acceptance awesomeness.
