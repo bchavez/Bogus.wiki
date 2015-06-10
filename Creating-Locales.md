@@ -8,16 +8,25 @@ When **Bogus** is compiled, these `.js` files are executed in a JavaScript VM an
 
 The format of a locale should look like:
 
-{
-  "de": {
-    "title": "German",
-    "address": {
-      "city_prefix": [
-        "Nord",
-        "Ost",
-        "West",
-        "Süd",
-        "Neu",
-        "Alt",
-        "Bad"
+```
+var en = {};
+module["exports"] = en;
+en.title = "English";
+en.separator = " & ";
+en.address = {
+      "city_prefix":[
+          "North","East","South"
       ],
+      "city_suffix":[
+          "town","ville","fort"
+       ]
+   };
+en.name = {
+         "first_name":[
+              "Brian", "Sandra", "Alex", "Dave"
+         ],
+         "last_name":[
+              "Chavez", "Smith", "Tate", "Jones"
+         ]
+    }
+```
