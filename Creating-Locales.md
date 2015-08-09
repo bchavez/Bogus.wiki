@@ -1,4 +1,4 @@
-Locales are simple `.js` JavaScript files. **Bogus** is using a direct copy of locales from **faker.js**, so keeping up with the format original **node.js** format is necessary for compatibility between both projects. Ideally, we'd like to keep both **faker.js** and **Bogus** locales in sync so both projects can benefit from the community locale contributions.
+Locales are simple `.js` JavaScript files. **Bogus** is using a direct copy of locales from **faker.js**, so keeping up with the original **node.js** format is necessary for compatibility between both projects. Ideally, we'd like to keep both **faker.js** and **Bogus** locales in sync so both projects can benefit from the community locale contributions.
 
 #### Submit your Locale to faker.js master ####
 First, go to the main [`faker.js`](https://github.com/Marak/faker.js/tree/master/lib/locales) repo and submit a pull request for your new locale.
