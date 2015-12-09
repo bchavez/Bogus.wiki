@@ -1,5 +1,5 @@
 Bogus for .NET/C#
 =======
 
-* Examples
+* [Examples](https://github.com/bchavez/Bogus/tree/master/Source/Bogus.Tests)
 * [Creating Locales](https://github.com/bchavez/Bogus/wiki/Creating-Locales)
