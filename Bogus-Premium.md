@@ -19,11 +19,11 @@ With the **Bogus** **Premium** license, you get access to:
 | `Bogus.Location`<br>(extended dataset) | :x: | :white_check_mark: | A dataset that contains real geographical information for places and things. Create fake GPS points and paths. Helpful for testing location-based aware apps.
 | `Bogus.Tools.Analyzer`<br>(code fix analyzer)| :x: | :white_check_mark: | A Roslyn Analyzer and Code Fixer to generate .RuleFor rules at compile time.
 
-So what are you waiting for? Get a [premium license](https://www.bitarmory.com/payments/bogus) now and help support this really cool project! :smile:
+So what are you waiting for? Get a [premium license]() now and help support this really cool project! :smile:
 
 How to buy
 ----------
-You can purchase a **Bogus Premium** license [**here**](https://www.bitarmory.com/payments/bogus). Licenses are sold by [**Bit Armory Inc**](https://www.bitarmory.com) ([Brian's](http://github.com/bchavez) small .NET software consulting business). 
+You can purchase a **Bogus Premium** license [**here**](). Licenses are sold by [**Bit Armory Inc**](https://www.bitarmory.com) ([Brian's](http://github.com/bchavez) small .NET software consulting business). 
 
 After your purchase, you should receive an email (if not, check SPAM folder). The email will contain your license key to unlock Bogus' premium features and datasets. Simply set the license key anywhere in your project code where you use **Bogus**:
 
