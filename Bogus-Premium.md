@@ -1,4 +1,4 @@
-[**Bogus**](https://github.com/bchavez/Bogus) is a great open-source tool for generating realistic-but-fake data for the **.NET** platform. <img src="https://raw.githubusercontent.com/bchavez/Bogus/master/Docs/logo_green.png" align='right' />
+<img src="https://raw.githubusercontent.com/bchavez/Bogus/master/Docs/logo_green.png" align='right' />[**Bogus**](https://github.com/bchavez/Bogus) is a great open-source tool for generating realistic-but-fake data for the **.NET** platform.
 
 The open-source world is a wonderful place but it's not without issues. It's common to see open-source projects fall by the wayside for various reasons. It takes a lot of hard work and dedication to keep an open-source project moving forward.
 
