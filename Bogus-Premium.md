@@ -1,34 +1,87 @@
 <img src="https://raw.githubusercontent.com/bchavez/Bogus/master/Docs/logo_green.png" align='right' />[**Bogus**](https://github.com/bchavez/Bogus) is a great open-source tool for generating realistic-but-fake data for the **.NET** platform.
 
-The open-source world is a wonderful place but it's not without issues. It's common to see open-source projects fall by the wayside for various reasons. It takes a lot of hard work and dedication to keep an open-source project moving forward.
+The open-source world is a wonderful place but it's not without issues. It's common to see open-source projects abandoned for various reasons. It takes a lot of hard work and dedication to keep an open-source project moving forward.
 
-As developers, we want to use high-quality tools to get work done. **Bogus** is one of those high-quality tools. We want a  sustainable long-term plan to keep it that way. That's why **Bogus** has a commercial add-on called **Bogus Premium** that offers more datasets, advanced features, and productivity tools to help you get more work done.
+As developers, we want to use high-quality tools to get work done. **Bogus** is one of those high-quality tools. We want a sustainable long-term plan to keep it that way. That's why **Bogus** has a commercial subscription add-on called **Bogus Premium** that offers more datasets, advanced features, and productivity tools to help you get more work done quickly.
 
-And hey, what other better way to support your favorite OSS project and get something new in return? :smiley: 
+And hey, what better way to support your favorite OSS project and get something new in return? :smiley: 
 
 The Premium License
 ======
 
-With the **Bogus** **Premium** license, you get access to:
+With an active **Bogus** **Premium** license, you get access to:
 
 | Feature             | Bogus | Bogus Premium | |
 |:-------------------:|:-------------------------------:|:-------------:|-|
-| `Bogus` | :white_check_mark: | :white_check_mark: | The always free and open-source fake data generator for **.NET** |
-| `Bougs.Automotive`<br>(extended dataset) | :x: | :white_check_mark: | A dataset for the Automotive industry. Generate VIN numbers, car make/models, parts, and license plate numbers.
-| `Bogus.Healtchare`<br>(extended dataset) | :x: | :white_check_mark: | A dataset for the Healthcare industry. Generate fake medical records, injuries, diagnosis, and drug dosages. Espeically helpful in HIPAA regulated enviornments.
-| `Bogus.Location`<br>(extended dataset) | :x: | :white_check_mark: | A dataset that contains real geographical information for places and things. Create fake GPS points and paths. Helpful for testing location-based aware apps.
-| `Bogus.Tools.Analyzer`<br>(code fix analyzer)| :x: | :white_check_mark: | A Roslyn Analyzer and Code Fixer to generate .RuleFor rules at compile time.
+| `Bogus` | :heavy_check_mark: | :heavy_check_mark: | The always free and open-source fake data generator for **.NET**. |
+| **Data Sets** |
+| `Bogus.Healtchare` | :x: | :heavy_check_mark: | A dataset for the Healthcare industry. Generate fake medical records, injuries, diagnosis, and drug dosages. Especially helpful in HIPAA regulated environments.
+| `Bougs.Hollywood` | :x: | :heavy_check_mark: | A dataset for the Entertainment industry. Generate movie titles, tag lines, and genres. Data used in this library is sourced from [Kaggle](https://www.kaggle.com/tmdb/tmdb-movie-metadata) and used with permission from [**TMDb**](https://www.themoviedb.org).
+| `Bogus.Locations` | :x: | :heavy_check_mark: | A dataset that contains real geographical information for places and things. Create fake GPS points and paths. Helpful for creating geodesic data for location-based aware apps.
+| `Bogus.Text` | :x: | :heavy_check_mark: | A dataset that contains historical texts in the public domain. Create fake sentences from famous speeches, classic books, and law.
+| **Tooling** |
+| `Bogus.Tools.Analyzer` | :x: | :heavy_check_mark: | A Roslyn Analyzer and Code Fixer to generate and detect missing `.RuleFor` rules at compile time.
 
-So what are you waiting for? Get a [premium license]() now and help support this really cool project! :smile:
+<!--| All Source Code Access | :x: | :white_check_mark: | Includes access to the private repository for all premium components. Contact bchavez@bitarmory.com to obtain access.-->
+
+
+
+So what are you waiting for? Get a [premium license](https://www.bitarmory.com/payments/bogus) now and help support this really cool project! :smile: Over time, we plan on adding more data sets and tooling.
 
 How to buy
 ----------
-You can purchase a **Bogus Premium** license [**here**](). Licenses are sold by [**Bit Armory Inc**](https://www.bitarmory.com) ([Brian's](http://github.com/bchavez) small .NET software consulting business). 
+You can purchase a **Bogus Premium** subscription license [**here**](https://www.bitarmory.com/payments/bogus). Licenses are sold by [**Bit Armory Inc**](https://www.bitarmory.com) ([Brian's](http://github.com/bchavez) small **.NET** software consulting business). 
 
-After your purchase, you should receive an email (if not, check SPAM folder). The email will contain your license key to unlock Bogus' premium features and datasets. Simply set the license key anywhere in your project code where you use **Bogus**:
+
+How to activate
+---------------
+
+After your purchase, you should receive an email (if not, check SPAM folder). The email will contain your license key to unlock **Bogus Premium** features. There are two ways to activate:
+
+#### 1. LicenseKey File (recommended)
+Your `Bogus.Premium.LicenseKey` file is attached to the email you receive. Place the `Bogus.Premium.LicenseKey` file your root project folder. By default, the `Bogus.Premium.LicenseKey` can be placed in any parent folder along the path to **`Bogus.dll`**.
+
+For example, given the full path to `C:\Projects\MyApp\bin\Debug\Bogus.dll`, the license file discovery will be sought in:
+* `C:\Projects\MyApp\bin\Debug\`
+* `C:\Projects\MyApp\bin\`
+* `C:\Projects\MyApp\`
+* `C:\Projects\`
+* `C:\`
+
+#### 2. Static `License` class
+
+Simply set the license key anywhere in your project code where you use **Bogus**:
 
 ```
-
+Bogus.Premium.License.LicenseTo = "My Company"
+Bogus.Premium.License.LicenseKey = "32fjxNYLQas..."
 ```
 
-If you have any issues, feel free to contact [Brian](https://github.com/bchavez) at bchavez@bitarmory.com.
+***Note***: This method of activation will not work or activate `Bogus.Tools.Analyzer`. To get `Bogus.Tools.Analzyer` to work you should use the recommended `LicenseKey` file method outlined in method 1. 
+
+If you have any issues, feel free to contact [Brian](https://github.com/bchavez) at [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com).
+
+
+Frequently asked questions
+------
+### What am I buying?
+You are buying the ability to use the premium **NuGet** packages that extend **Bougs** with extra datasets and features. Premium licenses are billed annually per developer.
+
+### What is the buying process?
+Click [**here**](https://www.bitarmory.com/payments/bogus) and enter your information. Instructions to get your license key to activate the premium features will be emailed and are outlined above.
+
+### How many licenses do I need to buy?
+A license is required for each developer on the team that uses **Bogus Premium** **NuGet** packages and tools.
+
+If you have a large development team or you don't want to manage per developer licenses and prefer a site license will cover all developers in a company. Contact [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com) for more information.
+
+### How long does a license last for?
+Your license lasts for **one** year beginning at the time of purchase. License renewal is necessary to continue using **Bogus**' premium features and datasets. You will be billed annually unless you cancel ahead of time. If you need help canceling your premium license subscription, contact [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com).
+
+
+<!--
+### Can I view the EULA?
+Yes, you can view the End User License Agreement.-->
+
+### Additional questions
+Email [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com) with any questions you have about purchasing **Bogus Premium**.
