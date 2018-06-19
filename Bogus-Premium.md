@@ -4,7 +4,7 @@ The open-source world is a wonderful place but it's not without issues. It's com
 
 As developers, we want to use high-quality tools to get work done. **Bogus** is one of those high-quality tools. We want a sustainable long-term plan to keep it that way. That's why **Bogus** has a commercial subscription add-on called **Bogus Premium** that offers more datasets, advanced features, and productivity tools to help you get more work done quickly.
 
-And hey, what better way to support your favorite OSS project and get something new in return? :smiley: 
+And hey, what better way to support your favorite OSS project and get something new and shiny in return? :sunglasses: 
 
 The Premium License
 ======
@@ -30,7 +30,7 @@ So what are you waiting for? Get a [premium license](https://www.bitarmory.com/p
 
 How to buy
 ----------
-You can purchase a **Bogus Premium** subscription license [**here**](https://www.bitarmory.com/payments/bogus). Licenses are sold by [**Bit Armory Inc**](https://www.bitarmory.com) ([Brian's](http://github.com/bchavez) small **.NET** software consulting business). 
+You can purchase a **Bogus Premium** subscription license [**here**](https://www.bitarmory.com/payments/bogus). Licenses are sold by [**Bit Armory Inc**](https://www.bitarmory.com) ([Brian's](http://github.com/bchavez) small software business). 
 
 
 How to activate
@@ -38,7 +38,7 @@ How to activate
 
 After your purchase, you should receive an email (if not, check SPAM folder). The email will contain your license key to unlock **Bogus Premium** features. There are two ways to activate:
 
-#### 1. LicenseKey File (recommended)
+#### Method 1: LicenseKey File (recommended)
 Your `Bogus.Premium.LicenseKey` file is attached to the email you receive. Place the `Bogus.Premium.LicenseKey` file your root project folder. By default, the `Bogus.Premium.LicenseKey` can be placed in any parent folder along the path to **`Bogus.dll`**.
 
 For example, given the full path to `C:\Projects\MyApp\bin\Debug\Bogus.dll`, the license file discovery will be sought in:
@@ -48,7 +48,9 @@ For example, given the full path to `C:\Projects\MyApp\bin\Debug\Bogus.dll`, the
 * `C:\Projects\`
 * `C:\`
 
-#### 2. Static `License` class
+In the example above, placing the `Bogus.Premium.LicenseKey` file in ***any folder*** shown above will activate premium features.
+
+#### Method 2: Static `License` class
 
 Simply set the license key anywhere in your project code where you use **Bogus**:
 
@@ -57,7 +59,7 @@ Bogus.Premium.License.LicenseTo = "My Company"
 Bogus.Premium.License.LicenseKey = "32fjxNYLQas..."
 ```
 
-***Note***: This method of activation will not work or activate `Bogus.Tools.Analyzer`. To get `Bogus.Tools.Analzyer` to work you should use the recommended `LicenseKey` file method outlined in method 1. 
+***Note***: This method of activation will not work or activate `Bogus.Tools.Analyzer`. To get `Bogus.Tools.Analzyer` to work you should use the recommended `LicenseKey` file method outlined in **Method 1**. 
 
 If you have any issues, feel free to contact [Brian](https://github.com/bchavez) at [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com).
 
@@ -76,8 +78,7 @@ A license is required for each developer on the team that uses **Bogus Premium**
 If you have a large development team or you don't want to manage per developer licenses and prefer a site license will cover all developers in a company. Contact [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com) for more information.
 
 ### How long does a license last for?
-Your license lasts for **one** year beginning at the time of purchase. License renewal is necessary to continue using **Bogus**' premium features and datasets. You will be billed annually unless you cancel ahead of time. If you need help canceling your premium license subscription, contact [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com).
-
+Your license lasts for **one** year beginning at the time of purchase. License renewal is necessary to continue using **Bogus**' premium features and datasets. You will be billed annually unless you cancel ahead of time. If you need help canceling your premium license subscription, contact [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com). Canceled or revoked licenses are enforced by **NuGet** package updates.
 
 <!--
 ### Can I view the EULA?
