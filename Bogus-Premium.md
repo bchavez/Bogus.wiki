@@ -30,16 +30,19 @@ So what are you waiting for? Get a [premium license](https://www.bitarmory.com/p
 
 How to buy
 ----------
-You can purchase a **Bogus Premium** subscription license [**here**](https://www.bitarmory.com/payments/bogus). Licenses are sold by [**Bit Armory Inc**](https://www.bitarmory.com) ([Brian's](http://github.com/bchavez) small software business). 
+You can purchase a **Bogus Premium** subscription license at the following link:
+* **https://www.bitarmory.com/bogus**
+
+Licenses are sold by [**Bit Armory Inc**](https://www.bitarmory.com) ([Brian's](http://github.com/bchavez) small software business). After you enter your payment details and confirm the subscription you will receive an email with a `Bogus.Premium.LicenseKey` file attachment. You use the `Bogus.Premium.LicenseKey` to activate **Bogus Premium** features. Continue reading below on how to activate **Bogus Premium** features with your `Bogus.Premium.LicenseKey` file.
 
 
 How to activate
 ---------------
 
-After your purchase, you should receive an email (if not, check SPAM folder). The email will contain your license key to unlock **Bogus Premium** features. There are two ways to activate:
+There are two ways to activate **Bogus Premium**:
 
 #### Method 1: LicenseKey File (recommended)
-Your `Bogus.Premium.LicenseKey` file is attached to the email you receive. Place the `Bogus.Premium.LicenseKey` file your root project folder. By default, the `Bogus.Premium.LicenseKey` can be placed in any parent folder along the path to **`Bogus.dll`**.
+Your `Bogus.Premium.LicenseKey` file is attached to the email you receive. Place the `Bogus.Premium.LicenseKey` file in the your root project folder. By default, the `Bogus.Premium.LicenseKey` can be placed in any parent folder along the path to **`Bogus.dll`**.
 
 For example, given the full path to `C:\Projects\MyApp\bin\Debug\Bogus.dll`, the license file discovery will be sought in:
 * `C:\Projects\MyApp\bin\Debug\`
@@ -48,7 +51,7 @@ For example, given the full path to `C:\Projects\MyApp\bin\Debug\Bogus.dll`, the
 * `C:\Projects\`
 * `C:\`
 
-In the example above, placing the `Bogus.Premium.LicenseKey` file in ***any folder*** shown above will activate premium features.
+In the example above, placing the `Bogus.Premium.LicenseKey` file in ***any folder*** shown above will activate premium features. That's it!
 
 #### Method 2: Static `License` class
 
@@ -59,7 +62,7 @@ Bogus.Premium.License.LicenseTo = "My Company"
 Bogus.Premium.License.LicenseKey = "32fjxNYLQas..."
 ```
 
-***Note***: This method of activation will not work or activate `Bogus.Tools.Analyzer`. To get `Bogus.Tools.Analzyer` to work you should use the recommended `LicenseKey` file method outlined in **Method 1**. 
+***Note***: This method only works with extended **datasets**. This method of activation will **not work or activate** `Bogus.Tools.Analyzer`. To get `Bogus.Tools.Analzyer` to work you should use the recommended `LicenseKey` file method outlined in **Method 1**. 
 
 If you have any issues, feel free to contact [Brian](https://github.com/bchavez) at [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com).
 
@@ -67,7 +70,7 @@ If you have any issues, feel free to contact [Brian](https://github.com/bchavez)
 Frequently asked questions
 ------
 ### What am I buying?
-You are buying the ability to use the premium **NuGet** packages that extend **Bougs** with extra datasets and features. Premium licenses are billed annually per developer.
+You are buying the ability to use the premium **NuGet** packages that extend **Bougs** with extra datasets and features. Premium licenses are billed annually/yearly per developer.
 
 ### What is the buying process?
 Click [**here**](https://www.bitarmory.com/payments/bogus) and enter your information. Instructions to get your license key to activate the premium features will be emailed and are outlined above.
@@ -75,10 +78,10 @@ Click [**here**](https://www.bitarmory.com/payments/bogus) and enter your inform
 ### How many licenses do I need to buy?
 A license is required for each developer on the team that uses **Bogus Premium** **NuGet** packages and tools.
 
-If you have a large development team or you don't want to manage per developer licenses and prefer a site license will cover all developers in a company. Contact [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com) for more information.
+If you have a large development team or you don't want to manage per developer licenses and prefer a site license that will cover all developers in a company. Contact [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com) for more information.
 
 ### How long does a license last for?
-Your license lasts for **one** year beginning at the time of purchase. License renewal is necessary to continue using **Bogus**' premium features and datasets. You will be billed annually unless you cancel ahead of time. If you need help canceling your premium license subscription, contact [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com). Canceled or revoked licenses are enforced by **NuGet** package updates.
+Your license lasts for **one** year beginning at the time of purchase. License renewal is necessary to continue using **Bogus**' premium features and datasets. You will be billed annually unless you cancel ahead of time before your renewal date. If you need help canceling your premium license subscription, contact [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com). Canceled or revoked licenses are enforced by **NuGet** package updates.
 
 <!--
 ### Can I view the EULA?
