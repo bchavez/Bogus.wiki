@@ -13,20 +13,24 @@ With an active **Bogus** **Premium** license, you get access to:
 
 | Feature             | Bogus | Bogus Premium | |
 |:-------------------:|:-------------------------------:|:-------------:|-|
-| `Bogus` | :heavy_check_mark: | :heavy_check_mark: | The always free and open-source fake data generator for **.NET**. |
+| [**`Bogus`**](https://www.nuget.org/packages/Bogus/) | :heavy_check_mark: | :heavy_check_mark: | The always free and open-source fake data generator for **.NET**. |
 | **Data Sets** |
-| `Bogus.Healtchare` | :x: | :heavy_check_mark: | A dataset for the Healthcare industry. Generate fake medical records, injuries, diagnosis, and drug dosages. Especially helpful in HIPAA regulated environments.
-| `Bougs.Hollywood` | :x: | :heavy_check_mark: | A dataset for the Entertainment industry. Generate movie titles, tag lines, and genres. Data used in this library is sourced from [Kaggle](https://www.kaggle.com/tmdb/tmdb-movie-metadata) and used with permission from [**TMDb**](https://www.themoviedb.org).
-| `Bogus.Locations` | :x: | :heavy_check_mark: | A dataset that contains real geographical information for places and things. Create fake GPS points and paths. Helpful for creating geodesic data for location-based aware apps.
-| `Bogus.Text` | :x: | :heavy_check_mark: | A dataset that contains historical texts in the public domain. Create fake sentences from famous speeches, classic books, and law.
+| [**`Bogus.Healtchare`**](https://www.nuget.org/packages/Bogus.Healthcare/) | :x: | :heavy_check_mark: | A dataset for the Healthcare industry. Generate fake medical records, injuries, diagnosis, and drug dosages. Especially helpful in HIPAA regulated environments.
+| [**`Bougs.Hollywood`**](https://www.nuget.org/packages/Bogus.Hollywood/) | :x: | :heavy_check_mark: | A dataset for the Entertainment industry. Generate movie titles, tag lines, and genres. Data used in this library is sourced from [Kaggle](https://www.kaggle.com/tmdb/tmdb-movie-metadata) and used with permission from [**TMDb**](https://www.themoviedb.org).
+| [**`Bogus.Locations`**](https://www.nuget.org/packages/Bogus.Locations/) | :x: | :heavy_check_mark: | A dataset that contains real geographical information for places and things. Create fake GPS points and paths. Helpful for creating geodesic data for location-based aware apps.
+| [**`Bogus.Text`**](https://www.nuget.org/packages/Bogus.Text/) | :x: | :heavy_check_mark: | A dataset that contains historical texts in the public domain. Create fake sentences from famous speeches, classic books, and law.
 | **Tooling** |
-| `Bogus.Tools.Analyzer` | :x: | :heavy_check_mark: | A Roslyn Analyzer and Code Fixer to generate and detect missing `.RuleFor` rules at compile time.
+| [**`Bogus.Tools.Analyzer`**](https://www.nuget.org/packages/Bogus.Tools.Analyzer/) | :x: | :heavy_check_mark: | A Roslyn Analyzer and Code Fixer to generate and detect missing `.RuleFor` rules at compile time.
+
+Save time and be more productive! Have your IDE write **Bogus** code for you!
+
+<img src="https://raw.githubusercontent.com/bchavez/Bogus/master/Docs/bogus_premium_tools_analyzer_demo.gif" />
 
 <!--| All Source Code Access | :x: | :white_check_mark: | Includes access to the private repository for all premium components. Contact bchavez@bitarmory.com to obtain access.-->
 
 
 
-So what are you waiting for? Get a [premium license](https://www.bitarmory.com/payments/bogus) now and help support this really cool project! :smile: Over time, we plan on adding more data sets and tooling.
+So what are you waiting for? Get a [premium license](https://www.bitarmory.com/bogus) now and help support this really cool project! :smile: Over time, we plan on adding more data sets and tooling.
 
 How to buy
 ----------
@@ -73,7 +77,7 @@ Frequently asked questions
 You are buying the ability to use the premium **NuGet** packages that extend **Bougs** with extra datasets and features. Premium licenses are billed annually/yearly per developer.
 
 ### What is the buying process?
-Click [**here**](https://www.bitarmory.com/payments/bogus) and enter your information. Instructions to get your license key to activate the premium features will be emailed and are outlined above.
+Click [**here**](https://www.bitarmory.com/bogus) and enter your information. Instructions to get your license key to activate the premium features will be emailed and are outlined above.
 
 ### How many licenses do I need to buy?
 A license is required for each developer on the team that uses **Bogus Premium** **NuGet** packages and tools.
