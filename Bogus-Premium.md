@@ -15,7 +15,7 @@ With an active **Bogus** **Premium** license, you get access to:
 |:-------------------:|:-------------------------------:|:-------------:|-|
 | [**`Bogus`**](https://www.nuget.org/packages/Bogus/) | :heavy_check_mark: | :heavy_check_mark: | The always free and open-source fake data generator for **.NET**. |
 | **Data Sets** |
-| [**`Bogus.Healtchare`**](https://www.nuget.org/packages/Bogus.Healthcare/) | :x: | :heavy_check_mark: | A dataset for the Healthcare industry. Generate fake medical records, injuries, diagnosis, and drug dosages. Especially helpful in HIPAA regulated environments.
+| [**`Bogus.Healthcare`**](https://www.nuget.org/packages/Bogus.Healthcare/) | :x: | :heavy_check_mark: | A dataset for the Healthcare industry. Generate fake medical records, injuries, diagnosis, and drug dosages. Especially helpful in HIPAA regulated environments.
 | [**`Bougs.Hollywood`**](https://www.nuget.org/packages/Bogus.Hollywood/) | :x: | :heavy_check_mark: | A dataset for the Entertainment industry. Generate movie titles, tag lines, and genres. Data used in this library is sourced from [Kaggle](https://www.kaggle.com/tmdb/tmdb-movie-metadata) and used with permission from [**TMDb**](https://www.themoviedb.org).
 | [**`Bogus.Locations`**](https://www.nuget.org/packages/Bogus.Locations/) | :x: | :heavy_check_mark: | A dataset that contains real geographical information for places and things. Create fake GPS points and paths. Helpful for creating geodesic data for location-based aware apps.
 | [**`Bogus.Text`**](https://www.nuget.org/packages/Bogus.Text/) | :x: | :heavy_check_mark: | A dataset that contains historical texts in the public domain. Create fake sentences from famous speeches, classic books, and law.
