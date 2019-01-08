@@ -26,6 +26,8 @@ Save time and be more productive! Have your IDE write **Bogus** code for you!
 
 <img src="https://raw.githubusercontent.com/bchavez/Bogus/master/Docs/bogus_premium_tools_analyzer_demo.gif" />
 
+**Note:** The **Bogus** analyzer requires an IDE that supports **C#** analyzers (like **Visual Studio 2017**). Tools like **LINQPad** don't support **C#** analyzers. 
+
 <!--| All Source Code Access | :x: | :white_check_mark: | Includes access to the private repository for all premium components. Contact bchavez@bitarmory.com to obtain access.-->
 
 
