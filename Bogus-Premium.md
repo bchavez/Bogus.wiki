@@ -89,7 +89,7 @@ Bogus.Premium.License.LicenseKey = "32fjxNYLQas..."
 
 ***Note***: This method only works with extended **datasets**. This method of activation will **not work or activate** `Bogus.Tools.Analyzer`. To get `Bogus.Tools.Analzyer` to work you should use the recommended `LicenseKey` file method outlined in **Method 1**. 
 
-### Analyzer Setup for Visual Studio 2017 for Windows
+### Analyzer Setup for JetBrains Rider and Visual Studio 2017 
 Install the `Bogus.Tools.Analyzer` package like you would any other **C#** analyzer. Edit your `.csproj` file with the following:
 ```xml
 <ItemGroup>
