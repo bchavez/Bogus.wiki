@@ -38,7 +38,7 @@ The `Bogus.Tools.Analyzer` requires an IDE that supports Roslyn **C#** analyzers
 | [Visual Studio 2017][2]         | :heavy_check_mark: |                    |                    | Install `Bogus.Tools.Analzyer` like any other **NuGet** package. |
 | [Visual Studio for Mac 2017][2] |                    | :heavy_check_mark: |                    | Requires `<Analyzer />` in `.csproj` file. [See setup notes here.][7]|
 | [VS Code][3]                    | :x:                | :x:                | :x:                | Waiting for [Issue 43 in OmniSharp.][5]  |
-| [LINQPad][4]                    | :x:                | :x:                | :x:                |         |
+| [LINQPad][4]                    | :x:                |                    |                    |         |
 
 [1]: https://www.jetbrains.com/rider/
 [2]: https://visualstudio.microsoft.com/
