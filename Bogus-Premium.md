@@ -20,23 +20,25 @@ With an active **Bogus** **Premium** license, you get access to:
 | [**`Bogus.Locations`**](https://www.nuget.org/packages/Bogus.Locations/) | :x: | :heavy_check_mark: | A dataset that contains real geographical information for places and things. Create fake GPS points and paths. Helpful for creating geodesic data for location-based aware apps.
 | [**`Bogus.Text`**](https://www.nuget.org/packages/Bogus.Text/) | :x: | :heavy_check_mark: | A dataset that contains historical texts in the public domain. Create fake sentences from famous speeches, classic books, and law.
 | **Tooling** |
-| [**`Bogus.Tools.Analyzer`**](https://www.nuget.org/packages/Bogus.Tools.Analyzer/) | :x: | :heavy_check_mark: | A Roslyn Analyzer and Code Fixer to generate and detect missing `.RuleFor` rules at compile time. [Be sure to check your IDE compatibility here.](#bogustoolsanalzyer-minimum-requirements)
+| [**`Bogus.Tools.Analyzer`**](https://www.nuget.org/packages/Bogus.Tools.Analyzer/) | :x: | :heavy_check_mark: | A Roslyn Analyzer and Code Fixer to generate and detect missing `.RuleFor` rules at compile time. [Be sure to check your IDE compatibility here.](#bogustoolsanalzyer-ide-compatibility)
 
 Save time and be more productive! Have your IDE write **Bogus** code for you!
 
 <img src="https://raw.githubusercontent.com/bchavez/Bogus/master/Docs/bogus_premium_tools_analyzer_demo.gif" />
 
-### `Bogus.Tools.Analzyer` (minimum requirements)
+### `Bogus.Tools.Analzyer` (IDE compatibility)
 
-The `Bogus.Tools.Analyzer` requires an IDE that supports Roslyn **C#** analyzers. The table below shows the minimum requirements for the `Bogus.Tools.Analzyer` **NuGet** package.
+The `Bogus.Tools.Analyzer` requires an IDE that supports Roslyn **C#** analyzers.
 
-**Note:** All **Bogus Premium** Data Sets work across all operating systems and IDEs wherever [the minimum .NET runtimes][6] are supported. The `Bogus.Tools.Analzyer` is the only **NuGet** package that requires an IDE that supports the Roslyn **C#** analyzer compiler platform. 
+**Note:** All **Bogus Premium** ***Data Sets*** work across all operating systems and IDEs wherever [the minimum .NET runtimes][6] are supported. The `Bogus.Tools.Analzyer` is the only **NuGet** package that requires an IDE that supports the Roslyn **C#** analyzer compiler platform.
+
+The table below shows the ***minimum*** IDE requirements for the `Bogus.Tools.Analzyer` **NuGet** package. 
 
 | `Bogus.Tools.Analzyer`          | Windows            | Mac                | Linux              | Notes   |
 |:-------------------------------:|:------------------:|:------------------:|:------------------:|---------|
 | [JetBrains Rider 2018.3][1]     | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Install `Bogus.Tools.Analyzer` like any other **NuGet** package. |
 | [Visual Studio 2017][2]         | :heavy_check_mark: |                    |                    | Install `Bogus.Tools.Analzyer` like any other **NuGet** package. |
-| [Visual Studio for Mac 2017][2] |                    | :heavy_check_mark: |                    | Requires `<Analyzer />` in `.csproj` file. [See setup notes here.][7]|
+| [Visual Studio for Mac 2017 (7.8)][2] |                    | :heavy_check_mark: |                    | Requires `<Analyzer />` in `.csproj` file. [See setup notes here.][7]|
 | [VS Code][3]                    | :x:                | :x:                | :x:                | Waiting for [Issue 43 in OmniSharp.][5]  |
 | [LINQPad][4]                    | :x:                |                    |                    |         |
 
@@ -46,7 +48,7 @@ The `Bogus.Tools.Analyzer` requires an IDE that supports Roslyn **C#** analyzers
 [4]: https://www.linqpad.net/
 [5]: https://github.com/OmniSharp/omnisharp-vscode/issues/43
 [6]: https://github.com/bchavez/Bogus#download--install
-[7]: #analyzer-setup-for-visual-studio-for-mac
+[7]: #analyzer-setup
 
 <!--| All Source Code Access | :x: | :white_check_mark: | Includes access to the private repository for all premium components. Contact bchavez@bitarmory.com to obtain access.-->
 
@@ -89,17 +91,21 @@ Bogus.Premium.License.LicenseKey = "32fjxNYLQas..."
 
 ***Note***: This method only works with extended **datasets**. This method of activation will **not work or activate** `Bogus.Tools.Analyzer`. To get `Bogus.Tools.Analzyer` to work you should use the recommended `LicenseKey` file method outlined in **Method 1**. 
 
-### Analyzer Setup for JetBrains Rider and Visual Studio 2017 
-Install the `Bogus.Tools.Analyzer` package like you would any other **C#** analyzer. Edit your `.csproj` file with the following:
+## Analyzer Setup
+### Analyzer Setup for All IDEs 
+Install the `Bogus.Tools.Analyzer` package like you would any other **C#** analyzer. Edit your `.csproj` file with the following code:
 ```xml
 <ItemGroup>
   <PackageReference Include="Bogus.Tools.Analyzer" Version="25.0.4" PrivateAssets="All"/>
 </ItemGroup>
 ```
+Be sure to place the `Bogus.Premium.LicenseKey` file anywhere along your project path as outlined in [Method 1](#method-1-licensekey-file-recommended). That's it!
 
-### Analyzer Setup for Visual Studio for Mac
+If you are using **Visual Studio for Mac** continue with the following steps below.
+
+### Extra Analyzer Setup for Visual Studio for Mac
 If you're using **Visual Studio for Mac**, you'll need to modify your `.csproj` with a little extra kick.
-1. First, add a NuGet reference to `Bogus.Tools.Analzyer`.
+1. Make sure you have a **NuGet** reference to `Bogus.Tools.Analzyer` (ie: `dotnet add package Bogus.Tools.Analyzer`).
 2. Restore packages (ie: `dotnet restore`).
 3. Open and edit your `.csproj`.
 4. Add the following code:
@@ -110,9 +116,9 @@ If you're using **Visual Studio for Mac**, you'll need to modify your `.csproj` 
    ```
 5. Replace `/Users/ACCOUNT` with your Mac account name in the snippet above.
 6. Replace `25.0.4` with the current version of the analyzer in the snippet above.
-7. Open `Terminal` app on your Mac and verify the path to `Bogus.Tools.Analyzer.dll` exists.
-8. Start **Visual Studio for Mac**; open your project and the analyzer should work!
-9. Don't forget to use your `Bogus.Premium.LicenseKey` file as outlined above!
+7. Open the `Terminal` app on your Mac and verify the path to `Bogus.Tools.Analyzer.dll` exists.
+8. Make sure to place the `Bogus.Premium.LicenseKey` file anywhere along your project path as outlined in [Method 1](#method-1-licensekey-file-recommended) above.
+9. Start **Visual Studio for Mac**; open your project and the analyzer should work! 
 
 If you have any issues, feel free to contact [Brian](https://github.com/bchavez) at [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com).
 
