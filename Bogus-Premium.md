@@ -20,7 +20,7 @@ With an active **Bogus** **Premium** license, you get access to:
 | [**`Bogus.Locations`**](https://www.nuget.org/packages/Bogus.Locations/) | :x: | :heavy_check_mark: | A dataset that contains real geographical information for places and things. Create fake GPS points and paths. Helpful for creating geodesic data for location-based aware apps.
 | [**`Bogus.Text`**](https://www.nuget.org/packages/Bogus.Text/) | :x: | :heavy_check_mark: | A dataset that contains historical texts in the public domain. Create fake sentences from famous speeches, classic books, and law.
 | **Tooling** |
-| [**`Bogus.Tools.Analyzer`**](https://www.nuget.org/packages/Bogus.Tools.Analyzer/) | :x: | :heavy_check_mark: | A Roslyn Analyzer and Code Fixer to generate and detect missing `.RuleFor` rules at compile time. [Be sure to check your IDE compatibility here.](#)
+| [**`Bogus.Tools.Analyzer`**](https://www.nuget.org/packages/Bogus.Tools.Analyzer/) | :x: | :heavy_check_mark: | A Roslyn Analyzer and Code Fixer to generate and detect missing `.RuleFor` rules at compile time. [Be sure to check your IDE compatibility here.](#bogustoolsanalzyer-minimum-requirements)
 
 Save time and be more productive! Have your IDE write **Bogus** code for you!
 
@@ -36,7 +36,7 @@ The `Bogus.Tools.Analyzer` requires an IDE that supports Roslyn **C#** analyzers
 |:-------------------------------:|:------------------:|:------------------:|:------------------:|---------|
 | [JetBrains Rider 2018.3][1]     | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Install `Bogus.Tools.Analyzer` like any other **NuGet** package. |
 | [Visual Studio 2017][2]         | :heavy_check_mark: |                    |                    | Install `Bogus.Tools.Analzyer` like any other **NuGet** package. |
-| [Visual Studio for Mac 2017][2] |                    | :heavy_check_mark: |                    | Requires `<Analyzer />` in `.csproj` file. See setup notes here.|
+| [Visual Studio for Mac 2017][2] |                    | :heavy_check_mark: |                    | Requires `<Analyzer />` in `.csproj` file. [See setup notes here.][7]|
 | [VS Code][3]                    | :x:                | :x:                | :x:                | Waiting for [Issue 43 in OmniSharp.][5]  |
 | [LINQPad][4]                    | :x:                | :x:                | :x:                |         |
 
@@ -46,7 +46,7 @@ The `Bogus.Tools.Analyzer` requires an IDE that supports Roslyn **C#** analyzers
 [4]: https://www.linqpad.net/
 [5]: https://github.com/OmniSharp/omnisharp-vscode/issues/43
 [6]: https://github.com/bchavez/Bogus#download--install
-
+[7]: #analyzer-setup-for-visual-studio-for-mac
 
 <!--| All Source Code Access | :x: | :white_check_mark: | Includes access to the private repository for all premium components. Contact bchavez@bitarmory.com to obtain access.-->
 
