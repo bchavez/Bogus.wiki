@@ -111,14 +111,13 @@ If you're using **Visual Studio for Mac**, you'll need to modify your `.csproj` 
 4. Add the following code:
    ```xml
    <ItemGroup>
-     <Analyzer Include="/Users/ACCOUNT/.nuget/packages/bogus.tools.analyzer/25.0.4/analyzers/dotnet/cs/Bogus.Tools.Analyzer.dll" />
+     <Analyzer Include="$(NugetPackageRoot)/bogus.tools.analyzer/25.0.4/analyzers/dotnet/cs/Bogus.Tools.Analyzer.dll" />
    </ItemGroup>
    ```
-5. Replace `/Users/ACCOUNT` with your Mac account name in the snippet above.
-6. Replace `25.0.4` with the current version of the analyzer in the snippet above.
-7. Open the `Terminal` app on your Mac and verify the path to `Bogus.Tools.Analyzer.dll` exists.
-8. Make sure to place the `Bogus.Premium.LicenseKey` file anywhere along your project path as outlined in [Method 1](#method-1-licensekey-file-recommended) above.
-9. Start **Visual Studio for Mac**; open your project and the analyzer should work! 
+5. Replace `25.0.4` with the current version of the analyzer in the snippet above.
+6. Open the `Terminal` app on your Mac and verify the path to `Bogus.Tools.Analyzer.dll` exists. For reference, the `$(NugetPackageRoot)` resolves to `/Users/ACCOUNT/.nuget/packages/`.
+7. Make sure to place the `Bogus.Premium.LicenseKey` file anywhere along your project path as outlined in [Method 1](#method-1-licensekey-file-recommended) above.
+8. Start **Visual Studio for Mac**; open your project and the analyzer should work! 
 
 If you have any issues, feel free to contact [Brian](https://github.com/bchavez) at [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com).
 
