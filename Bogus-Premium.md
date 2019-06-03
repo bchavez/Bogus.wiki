@@ -37,9 +37,9 @@ The table below shows the ***minimum*** IDE requirements for the `Bogus.Tools.An
 | `Bogus.Tools.Analzyer`          | Windows            | Mac                | Linux              | Notes   |
 |:-------------------------------:|:------------------:|:------------------:|:------------------:|---------|
 | [JetBrains Rider 2018.3][1]     | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Install `Bogus.Tools.Analyzer` like any other **NuGet** package. |
+| [Visual Studio Code][3]         | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | [See setup notes here.][8] |
 | [Visual Studio 2017][2]         | :heavy_check_mark: |                    |                    | Install `Bogus.Tools.Analzyer` like any other **NuGet** package. |
 | [Visual Studio for Mac 2017 (7.8)][2] |                    | :heavy_check_mark: |                    | Requires `<Analyzer />` in `.csproj` file. [See setup notes here.][7]|
-| [VS Code][3]                    | :x:                | :x:                | :x:                | Waiting for [Issue 43 in OmniSharp.][5]  |
 | [LINQPad][4]                    | :x:                |                    |                    |         |
 
 [1]: https://www.jetbrains.com/rider/
@@ -49,9 +49,7 @@ The table below shows the ***minimum*** IDE requirements for the `Bogus.Tools.An
 [5]: https://github.com/OmniSharp/omnisharp-vscode/issues/43
 [6]: https://github.com/bchavez/Bogus#download--install
 [7]: #analyzer-setup
-
-<!--| All Source Code Access | :x: | :white_check_mark: | Includes access to the private repository for all premium components. Contact bchavez@bitarmory.com to obtain access.-->
-
+[8]: #extra-analyzer-setup-for-visual-studio-code
 
 So what are you waiting for? Get a [premium license](https://www.bitarmory.com/bogus) now and help support this really cool project! :smile: Over time, we plan on adding more data sets and tooling.
 
@@ -120,6 +118,43 @@ If you're using **Visual Studio for Mac**, you'll need to modify your `.csproj` 
 8. Start **Visual Studio for Mac**; open your project and the analyzer should work! 
 
 If you have any issues, feel free to contact [Brian](https://github.com/bchavez) at [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com).
+
+### Extra Analyzer Setup for Visual Studio Code
+
+#### Minimum Requirements
+* [**Visual Studio Code**][3] `v1.34` or higher
+* [**C# for Visual Studio Code (powered by OmniSharp)**][100] extension `v1.19.1` or higher.
+* :warning: **VS Code Linux users only:** [Full **Mono** install][101]  `v5.20.1` or higher. 
+
+[100]:https://marketplace.visualstudio.com/items?itemName=ms-vscode.csharp
+[101]:https://www.mono-project.com/download/stable/#download-lin
+
+**Visual Studio Code** users need to explicitly enable `Enable Roslyn Analyzers` in **OmniSharp** extension settings page. Please verify you have the [**C# for Visual Studio Code**][100] extension installed with `v1.19.1` or higher. To `Enable Roslyn Analyzers`, please see the instructions below:
+
+<a href="https://raw.githubusercontent.com/wiki/bchavez/Bogus/vscode_settings.png" target="_blank"><img src="./vscode_settings.png" /></a>
+
+1. Select the **Extensions Icon** (`Ctrl+Shift+X`).
+2. Select the **Manage / Gear Icon** for `C# for Visual Studio Code` extension.
+3. Click **Configure Extension Settings**.
+4. Locate and enable `Omnisharp: Enable Roslyn Analyzers`.
+5. Save settings and close **Visual Studio Code**.
+6. Add the `Bogus.Tools.Analzyer` package to your project.
+   * `dotnet add package Bogus.Tools.Analyzer`
+7. Place the `Bogus.Premium.LicenseKey` file anywhere along your project path as outlined in [Method 1](#method-1-licensekey-file-recommended).
+
+That's it!
+
+***NOTE:*** If you're using **Visual Studio Code** on **Linux**, read below for an extra configuration step.
+
+:warning: **For Linux Visual Studio Code Users Only** :warning:
+
+If you're running **Visual Studio Code** on **Linux**:
+
+8. You'll need to install a [full version of **Mono** here][101] `v5.20.1` or higher.
+    * `apt install mono-devel`
+
+The reason is **VS Code**'s **OmniSharp** plugin for **Linux** ships with an *embedded* version of **Mono** that is not fully complete. When a full version of **Mono** is installed on **Linux**, **OmniSharp** will use the full version installed on the system; not the *embedded* incomplete **Mono** shipped with the extension.
+
 
 Frequently asked questions
 ------
