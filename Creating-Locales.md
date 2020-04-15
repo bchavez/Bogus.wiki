@@ -58,9 +58,9 @@ The process to update/change or add locales is outlined as follows:
     }
     ```
 
-1. Next, open a **command prompt** and `cd Source\Builder\` and execute `gulp import.locales`.
+1. Next, open a **command prompt** and `cd Source\Builder\` and execute `gulp importLocales`.
    ```
-   C:\Bogus\Source\Builder> gulp import.locales
+   C:\Bogus\Source\Builder> gulp importLocales 
    ```  
    **Note:** You'll need **node.js** installed and `gulp` installed as a global tool.
 
