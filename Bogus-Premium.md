@@ -39,6 +39,7 @@ The table below shows the ***minimum*** IDE requirements for the `Bogus.Tools.An
 | [JetBrains Rider 2018.3][1]     | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | Install `Bogus.Tools.Analyzer` like any other **NuGet** package. |
 | [Visual Studio Code][3]         | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | [See setup notes here.][8] |
 | [Visual Studio 2017][2]         | :heavy_check_mark: |                    |                    | Install `Bogus.Tools.Analzyer` like any other **NuGet** package. |
+| [Visual Studio 2019][2]         | :heavy_check_mark: |                    |                    | Install `Bogus.Tools.Analzyer` like any other **NuGet** package. |
 | [Visual Studio for Mac 2017 (7.8)][2] |                    | :heavy_check_mark: |                    | Requires `<Analyzer />` in `.csproj` file. [See setup notes here.][7]|
 | [LINQPad][4]                    | :x:                |                    |                    |         |
 
