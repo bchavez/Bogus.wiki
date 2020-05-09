@@ -168,14 +168,14 @@ Click [**here**](https://www.bitarmory.com/bogus) and enter your information. In
 ### How many licenses do I need to buy?
 A license is required for each developer on the team that uses **Bogus Premium** **NuGet** packages and tools.
 
-If you have a large development team or you don't want to manage per developer licenses and prefer a site license that will cover all developers in a company. Contact [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com) for more information.
+If you have a large development team or you don't want to manage per developer licenses and prefer a site license that will cover all developers in a company. Contact [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com) or [keybase.io/bchavez](https://keybase.io/bchavez) for more information.
 
 ### How long does a license last for?
-Your license lasts for **one** year beginning at the time of purchase. License renewal is necessary to continue using **Bogus**' premium features and datasets. You will be billed annually unless you cancel ahead of time before your renewal date. If you need help canceling your premium license subscription, contact [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com). Canceled or revoked licenses are enforced by **NuGet** package updates.
+Your license lasts for **one** year beginning at the time of purchase. License renewal is necessary to continue using **Bogus**' premium features and datasets. You will be billed annually unless you cancel ahead of time before your renewal date. If you need help canceling your premium license subscription, contact [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com) or [keybase.io/bchavez](https://keybase.io/bchavez). Canceled or revoked licenses are enforced by **NuGet** package updates.
 
 <!--
 ### Can I view the EULA?
 Yes, you can view the End User License Agreement.-->
 
 ### Additional questions
-Email [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com) with any questions you have about purchasing **Bogus Premium**.
+Contact Brian via [email](mailto:bchavez@bitarmory.com) (bchavez@bitarmory.com) or [keybase.io/bchavez](https://keybase.io/bchavez) with any questions you have about purchasing **Bogus Premium**.
