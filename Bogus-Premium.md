@@ -173,6 +173,9 @@ If you have a large development team or you don't want to manage per developer l
 ### How long does a license last for?
 Your license lasts for **one** year beginning at the time of purchase. License renewal is necessary to continue using **Bogus**' premium features and datasets. You will be billed annually unless you cancel ahead of time before your renewal date. If you need help canceling your premium license subscription, contact [bchavez@bitarmory.com](mailto:bchavez@bitarmory.com) or [keybase.io/bchavez](https://keybase.io/bchavez). Canceled or revoked licenses are enforced by **NuGet** package updates.
 
+### Can I use my license on a build agent?
+As long as you hold an **active** and **paid** license, you can use your existing license on any number of build agents.
+
 <!--
 ### Can I view the EULA?
 Yes, you can view the End User License Agreement.-->
