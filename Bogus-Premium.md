@@ -40,8 +40,11 @@ The table below shows the ***minimum*** IDE requirements for the `Bogus.Tools.An
 | [Visual Studio Code][3]         | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | [See setup notes here.][8] |
 | [Visual Studio 2017][2]         | :heavy_check_mark: |                    |                    | Install `Bogus.Tools.Analzyer` like any other **NuGet** package. |
 | [Visual Studio 2019][2]         | :heavy_check_mark: |                    |                    | Install `Bogus.Tools.Analzyer` like any other **NuGet** package. |
+| [Visual Studio 2022][2]         | :heavy_check_mark: |                    |                    | Install `Bogus.Tools.Analzyer` like any other **NuGet** package. |
 | [Visual Studio for Mac 2017 (7.8)][2] |                    | :heavy_check_mark: |                    | Requires `<Analyzer />` in `.csproj` file. [See setup notes here.][7]|
 | [LINQPad][4]                    | :x:                |                    |                    |         |
+
+* :bulb: **Pro Tip:** You can use the following the [`Bogus.Premium.Test`][9] project to test your `Bogus.Tools.Analyzer` integration. https://github.com/bchavez/Bogus.Premium.Test
 
 [1]: https://www.jetbrains.com/rider/
 [2]: https://visualstudio.microsoft.com/
@@ -51,6 +54,7 @@ The table below shows the ***minimum*** IDE requirements for the `Bogus.Tools.An
 [6]: https://github.com/bchavez/Bogus#download--install
 [7]: #analyzer-setup
 [8]: #extra-analyzer-setup-for-visual-studio-code
+[9]: https://github.com/bchavez/Bogus.Premium.Test
 
 So what are you waiting for? Get a [premium license](https://www.bitarmory.com/bogus) now and help support this really cool project! :smile: Over time, we plan on adding more data sets and tooling.
 
@@ -98,6 +102,9 @@ Install the `Bogus.Tools.Analyzer` package like you would any other **C#** analy
   <PackageReference Include="Bogus.Tools.Analyzer" Version="25.0.4" PrivateAssets="All"/>
 </ItemGroup>
 ```
+
+* :bulb: **Pro Tip:** You can use the following the [`Bogus.Premium.Test`](9) project to test your `Bogus.Tools.Analyzer` integration. https://github.com/bchavez/Bogus.Premium.Test
+
 Be sure to place the `Bogus.Premium.LicenseKey` file anywhere along your project path as outlined in [Method 1](#method-1-licensekey-file-recommended). That's it!
 
 If you are using **Visual Studio for Mac** continue with the following steps below.
