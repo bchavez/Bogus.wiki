@@ -7,7 +7,7 @@ You have two options:
 When possible, please use the recommended first option.
 
 ## Option 1: Submitting locale updates to **faker.js**
-First, go to the main [`faker.js`](https://github.com/Marak/faker.js/tree/master/lib/locales) repo and submit a pull request for your new locale.
+First, go to the main [`faker.js`](https://github.com/faker-js/faker/tree/next/src/locales) repo and submit a pull request for your new locale.
 
 Second, when your pull request is accepted by the main faker.js repo, [add an issue to Bogus](https://github.com/bchavez/Bogus) and we'll update our faker.js locales to use the latest locale data set. 
 
